@@ -1,50 +1,43 @@
-# Welcome to your Expo app 👋
+# Music Player App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+La razón de crear este proyecto fue librarme de los anuncios que tienen la mayoría de aplicaciones de reproducción de música en la Play Store.
 
-## Get started
+## Tecnologías usadas
 
-1. Install dependencies
+- Expo
+- React Native
+- Expo Storage (manejo de caché)
+- Expo Router
+- React Native Track Player
 
-   ```bash
-   npm install
-   ```
+## Instalación para probarlo en local
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+1. Clonar el repositorio
 
 ```bash
-npm run reset-project
+git clone https://github.com/JesusPereira-ctrl/music-player-app.git
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Navegar a la carpeta del proyecto
 
-## Learn more
+```bash
+cd music-player-app
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+3. Instalar dependencias
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+```
 
-## Join the community
+4. Ejecutar el proyecto en Android
 
-Join our community of developers creating universal apps.
+```bash
+npx expo run:android -d
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Descargar APK
+
+Puedes descargar la última versión aquí:
+
+https://github.com/JesusPereira-ctrl/music-player-app/releases/latest
